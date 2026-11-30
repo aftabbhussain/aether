@@ -2,6 +2,9 @@
 
 Aether is a file-level software defect prediction web application for GitHub repositories. Given a repository URL and a commit SHA, it inspects Java, Python, and C++ source files, extracts static code metrics and Git commit-history process metrics, and scores each file's defect risk using a trained XGBoost classifier with SHAP explanations.
 
+## Video Demo
+https://github.com/user-attachments/assets/43a928e3-aad5-437d-994b-44d709a0f637
+
 ## Project Layout
 
 - `server/` — FastAPI backend (`app.py`, `settings.py`, `schemas/`, `core/`, `spec/`, `storage/`)
